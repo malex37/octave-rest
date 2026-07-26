@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mise exec *)",
+      "Bash(octave-cli --no-line-editing --quiet)",
+      "Read(//tmp/**)",
+      "Bash(ssh carson *)",
+      "Bash(scp ~/.unison/octave-rest.prf carson:~/.unison/octave-rest.prf)"
+    ]
+  },
+  "skillOverrides": {
+    "ssh-hosts": "user-invocable-only"
+  }
+}
